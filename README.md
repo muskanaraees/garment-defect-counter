@@ -1,0 +1,1 @@
+# garment-defect-counter
